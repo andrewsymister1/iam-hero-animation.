@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IAM Hero Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hero-container">
+    <h1 class="hero-title">Where Cloud IAM Meets AI</h1>
+    <div class="iam-animation">
+      <p class="line" id="line1">User authenticated…</p>
+      <p class="line" id="line2">Access granted! ✅</p>
+      <p class="line" id="line3">Secure resource unlocked… 🔒</p>
+      <p class="line" id="line4">Access denied! ❌</p>
+    </div>
+    <div class="skill-badges">
+      <span>Azure AD, Okta, Entra ID integrations</span>
+      <span>MFA & Conditional Access implemented</span>
+      <span>RBAC & Zero Trust policies enforced</span>
+      <span>Identity lifecycle automation</span>
+    </div>
+    <a href="#portfolio" class="cta-button">Explore My IAM Labs →</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
